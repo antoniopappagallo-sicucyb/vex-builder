@@ -1,0 +1,6 @@
+{"bomFormat": "CycloneDX", "specVersion": "1.5", "version": 1,
+ "metadata": {"component": {"type": "firmware", "name": "demo-camera-fw", "version": "1.0.0"}},
+ "components": [
+  {"type": "library", "bom-ref": "pkg:generic/curl@8.0.0", "name": "curl", "version": "8.0.0", "purl": "pkg:generic/curl@8.0.0"},
+  {"type": "library", "bom-ref": "pkg:generic/zip@3.0", "name": "zip", "version": "3.0", "purl": "pkg:generic/zip@3.0"},
+  {"type": "library", "bom-ref": "pkg:generic/expat@2.5.0", "name": "expat", "version": "2.5.0", "purl": "pkg:generic/expat@2.5.0"}]}

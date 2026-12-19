@@ -1,0 +1,5 @@
+vuln_id,component,status,justification,detail
+CVE-2099-0001,curl@8.0.0,affected,,Update to a fixed release or apply the mitigation
+CVE-2099-0002,zip@3.0,not_affected,code_not_present,The vulnerable function is not compiled into this build
+CVE-2099-0003,expat@2.5.0,under_investigation,,Waiting for the manufacturer to confirm which modules are enabled
+CVE-2099-0002,curl@8.0.0,not_affected,code_not_present,The vulnerable function is not compiled into this build
